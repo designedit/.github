@@ -31,4 +31,6 @@ orders and transactions, user administration and file management through one mod
 
 In active development. The repositories are private for now.
 
-→ [designedit.io](https://www.designedit.io) · [info@designedit.io](mailto:info@designedit.io)
+Built by [Paul Smiechowicz](https://designofadecade.com) — [paul@designofadecade.com](mailto:paul@designofadecade.com)
+
+→ [designedit.io](https://www.designedit.io)
